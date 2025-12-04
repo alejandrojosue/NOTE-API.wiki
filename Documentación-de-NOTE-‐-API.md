@@ -121,4 +121,4 @@ Endpoints para crear, actualizar y listar sucursales.
 
 * Todos los endpoints requieren token JWT excepto Login.
 * El formato de responses es consistente para facilitar integración y manejo de errores.
-* Para ejemplos completos de request y response se recomienda consultar la colección de Postman: [Documentación en Postman](htt
+* Para ejemplos completos de request y response se recomienda consultar la colección de Postman: [Documentación en Postman](https://note88.postman.co/workspace/NOTE-Workspace~596ae21e-d957-4968-b392-e2fdaae8b340/collection/19283031-aaaa6d9b-6688-4331-9998-0cfec3e31309?action=share&creator=19283031&active-environment=19283031-3978cf66-71f1-4ad1-bbff-b3ee532aa0fe)
